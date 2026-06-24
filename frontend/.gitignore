@@ -1,0 +1,10 @@
+# 프론트엔드
+node_modules/
+.next/
+.env.local
+
+# 백엔드
+backend/.venv/
+backend/__pycache__/
+backend/todos.db
+backend/.env.local
